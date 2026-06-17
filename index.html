@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h1>Pinterest</h1>
+
+        <ul>
+            <li class="active">🏠 Home</li>
+            <li>🔍 Explore</li>
+            <li id="createBtn">📌 Create</li>
+            <li>🔔 Notifications</li>
+            <li>💬 Messages</li>
+            <li>👤 Profile</li>
+            <li>⚙ Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Section -->
+    <main class="main-content">
+
+        <!-- Top Navbar -->
+        <header class="topbar">
+            <h2>Pinterest Clone</h2>
+            <input type="text" id="searchInput" placeholder="Search">
+        </header>
+
+        <!-- Masonry Grid -->
+        <section class="gallery" id="gallery"></section>
+
+    </main>
+
+    <!-- Create Pin Popup -->
+    <div class="popup" id="popup">
+        <div class="popup-box">
+            <h2>Create Pin</h2>
+
+            <input type="text" id="pinTitle" placeholder="Enter title">
+            <input type="text" id="pinImage" placeholder="Enter image URL">
+            <textarea id="pinDesc" placeholder="Enter description"></textarea>
+
+            <button onclick="addPin()">Add Pin</button>
+            <button class="cancel" onclick="closePopup()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
